@@ -203,7 +203,7 @@ export const PROJECTS_DATA: ProjectItem[] = [
   },
   {
     id: 'cpms',
-    title: 'CPMS PRO',
+    title: 'Charge Point Management System Backend',
     titleZh: '电动车充电后台管理平台',
     subTitle: 'EV Charge Point Management System',
     subTitleZh: '电动车充电核心业务及项目精细化管理与敏捷交付平台',
@@ -353,8 +353,8 @@ export const PROJECTS_DATA: ProjectItem[] = [
   },
   {
     id: 'esim-monster',
-    title: 'eSIM Monster',
-    titleZh: 'eSIM Monster 全球流量电商平台',
+    title: 'Digital Assets Online Shopping Site',
+    titleZh: '数字资产在线购物网站',
     subTitle: 'Global 5G Travel eSIM E-Commerce Storefront',
     subTitleZh: '已正式上线的全球旅行 5G eSIM 跨境电商平台',
     description: 'Production e-commerce store selling prepaid 5G/4G travel eSIM data plans across 190+ countries and regions, featuring instant QR code delivery, transparent pricing, and hassle-free global connectivity.',
