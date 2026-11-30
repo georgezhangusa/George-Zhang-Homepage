@@ -311,7 +311,7 @@ export const PROJECTS_DATA: ProjectItem[] = [
     descriptionZh: '医学院申请辅导与智能诊断引擎，深度赋能医学成长与临床思维推理之路，提供量化录取背景评估与模拟临床鉴别诊断推演。',
     fullOverview: 'Med Project combines large-scale clinical case graphs and predictive admissions analytics. It delivers comprehensive MCAT preparation pathways, student portfolio diagnostic scoring, and interactive clinical case differential diagnostics for trainees and applicants.',
     fullOverviewZh: 'Med Project 结合大规模临床知识图谱与医学院招生录取预测分析，为有志于医学的学生提供从 MCAT/GPA 综合背景诊断、文书与临床经历优化，到模拟临床鉴别诊断的全流程智能化辅助引擎。',
-    category: 'healthcare',
+    category: 'other',
     categoryLabel: 'Healthcare AI',
     categoryLabelZh: '医疗健康与教育',
     url: 'https://med.gz2ai.com/',
@@ -350,6 +350,56 @@ export const PROJECTS_DATA: ProjectItem[] = [
     ],
     techStack: ['PyTorch', 'Transformers', 'FastAPI', 'BioBERT', 'TypeScript', 'Next.js'],
     demoType: 'med'
+  },
+  {
+    id: 'esim-monster',
+    title: 'eSIM Monster',
+    titleZh: 'eSIM Monster 全球流量电商平台',
+    subTitle: 'Global 5G Travel eSIM E-Commerce Storefront',
+    subTitleZh: '已正式上线的全球旅行 5G eSIM 跨境电商平台',
+    description: 'Production e-commerce store selling prepaid 5G/4G travel eSIM data plans across 190+ countries and regions, featuring instant QR code delivery, transparent pricing, and hassle-free global connectivity.',
+    descriptionZh: '已正式上线的正规全球旅行 eSIM 电商网站，覆盖全球 190+ 国家与地区 5G/4G 预付费高速流量套餐，支持下单即发二维码极速交付、免装 App 扫码即连与无忧跨境漫游。',
+    fullOverview: 'eSIM Monster is a live production e-commerce platform serving international business and leisure travelers with prepaid local, regional, and global 5G eSIM plans. Orders are provisioned automatically with instant on-screen and email QR delivery.',
+    fullOverviewZh: 'eSIM Monster 是面向全球商旅用户的正式上线 eSIM 电商平台，提供单国、区域及全球多国 5G 预付费数据套餐。支持在线安全支付与全自动发卡，购买后页面与邮件实时推送安装二维码。',
+    category: 'other',
+    categoryLabel: 'Global E-Commerce',
+    categoryLabelZh: '全球 eSIM 电商',
+    url: 'https://www.esim-monster.com/',
+    themeColor: 'cyan',
+    accentHex: '#06b6d4',
+    glowColor: 'rgba(6, 182, 212, 0.35)',
+    iconName: 'globe',
+    iconEmoji: '🌍',
+    tags: ['eSIM', 'E-Commerce', 'Global 5G', 'Travel Connectivity'],
+    tagsZh: ['全球 eSIM', '跨境电商', '5G 漫游流量', '即时二维码交付'],
+    metrics: [
+      { label: 'Global Coverage', labelZh: '覆盖国家与地区', value: '190+', change: '5G/4G', isPositive: true },
+      { label: 'QR Delivery', labelZh: '二维码极速交付', value: 'Instant', change: 'QR', isPositive: true },
+      { label: 'App Required', labelZh: '免装 App 直连', value: 'Zero', change: 'Direct', isPositive: true },
+      { label: 'Store Status', labelZh: '商城运行状态', value: 'Live', change: '24/7', isPositive: true },
+    ],
+    highlights: [
+      {
+        title: '190+ Destinations Prepaid 5G Plans',
+        titleZh: '覆盖 190+ 国家与地区 5G 流量套餐',
+        desc: 'Local, regional, and global eSIM data packages tailored for international travelers with zero hidden roaming fees.',
+        descZh: '提供单国、多国区域及全球通用高速流量包，价格透明，彻底告别昂贵传统国际漫游费。'
+      },
+      {
+        title: 'Instant Automated QR Provisioning',
+        titleZh: '全自动下单即发二维码极速激活',
+        desc: 'Purchased eSIM profiles are delivered immediately on screen and via email—no dedicated mobile app installation required.',
+        descZh: '支付完成后系统秒级自动发卡，网页与邮件同步推送安装二维码，无需下载专用 App 即可扫码启用。'
+      },
+      {
+        title: 'End-to-End Production E-Commerce Checkout',
+        titleZh: '正规线上电商全链路安全交易',
+        desc: 'Complete online storefront with real-time carrier inventory integration, secure checkout, and automated order fulfillment.',
+        descZh: '集成运营商实时库存、安全在线结算与自动化履约交付，全天候稳定服务全球跨境出行用户。'
+      }
+    ],
+    techStack: ['TypeScript', 'Next.js', 'Stripe', 'eSIM API'],
+    demoType: 'esim-monster'
   }
 ];
 
@@ -371,7 +421,7 @@ export const FOUNDER_INFO = {
     'TypeScript / React 19'
   ],
   systemStats: {
-    totalActivePipelines: '7 Active Platforms',
+    totalActivePipelines: '8 Active Platforms',
     globalTelemetryUptime: '99.98%',
     totalModelsDeployed: '14 Production Models',
     apiAvgLatency: '35ms'

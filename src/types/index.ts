@@ -1,6 +1,6 @@
 export type Language = 'zh' | 'en';
 
-export type ProjectCategory = 'all' | 'healthcare' | 'energy' | 'enterprise';
+export type ProjectCategory = 'all' | 'healthcare' | 'energy' | 'enterprise' | 'other';
 
 export interface ProjectMetric {
   label: string;
@@ -15,7 +15,7 @@ export interface ProjectTech {
   category: string;
 }
 
-export type ProjectId = 'aidc' | 'ems-bess' | 'bbem' | 'bat-soh' | 'cpms' | 'cpem' | 'med';
+export type ProjectId = 'aidc' | 'ems-bess' | 'bbem' | 'bat-soh' | 'cpms' | 'cpem' | 'med' | 'esim-monster';
 
 export interface ProjectItem {
   id: ProjectId;
@@ -27,7 +27,7 @@ export interface ProjectItem {
   descriptionZh: string;
   fullOverview: string;
   fullOverviewZh: string;
-  category: 'healthcare' | 'energy' | 'enterprise';
+  category: 'healthcare' | 'energy' | 'enterprise' | 'other';
   categoryLabel: string;
   categoryLabelZh: string;
   url: string;

@@ -189,3 +189,14 @@ test('calculateBbemEnergy computes net grid import and savings', async () => {
   assert.ok(result.cleanEnergyRatioPct > 0);
   assert.ok(result.demandChargeSavingsUsd > 0);
 });
+
+test('filterProjects supports other category including eSIM Monster', async () => {
+  const { PROJECTS_DATA } = await import('../data/projectsData.ts');
+  const otherProjects = filterProjects(PROJECTS_DATA, 'other', '');
+  assert.ok(otherProjects.some(p => p.id === 'esim-monster' && p.url === 'https://www.esim-monster.com/'));
+  assert.ok(otherProjects.some(p => p.id === 'med'));
+
+  const esimSearch = filterProjects(PROJECTS_DATA, 'all', 'esim');
+  assert.equal(esimSearch.length, 1);
+  assert.equal(esimSearch[0].id, 'esim-monster');
+});
