@@ -200,3 +200,13 @@ test('filterProjects supports other category including eSIM Monster', async () =
   assert.equal(esimSearch.length, 1);
   assert.equal(esimSearch[0].id, 'esim-monster');
 });
+
+test('filterProjects includes Z-Charge EV Charging Site Design Studio in energy category', async () => {
+  const { PROJECTS_DATA } = await import('../data/projectsData.ts');
+  const energyProjects = filterProjects(PROJECTS_DATA, 'energy', '');
+  assert.ok(energyProjects.some(p => p.id === 'site' && p.url === 'https://site.gz2ai.com/'));
+
+  const siteSearch = filterProjects(PROJECTS_DATA, 'all', 'Z-Charge');
+  assert.equal(siteSearch.length, 1);
+  assert.equal(siteSearch[0].id, 'site');
+});

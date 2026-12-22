@@ -15,7 +15,7 @@ export interface ProjectTech {
   category: string;
 }
 
-export type ProjectId = 'aidc' | 'ems-bess' | 'bbem' | 'bat-soh' | 'cpms' | 'cpem' | 'med' | 'esim-monster';
+export type ProjectId = 'aidc' | 'ems-bess' | 'bbem' | 'bat-soh' | 'cpms' | 'cpem' | 'med' | 'esim-monster' | 'site';
 
 export interface ProjectItem {
   id: ProjectId;

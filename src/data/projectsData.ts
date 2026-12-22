@@ -400,6 +400,56 @@ export const PROJECTS_DATA: ProjectItem[] = [
     ],
     techStack: ['TypeScript', 'Next.js', 'Stripe', 'eSIM API'],
     demoType: 'esim-monster'
+  },
+  {
+    id: 'site',
+    title: 'Z-Charge EV Charging Site Design Studio',
+    titleZh: 'Z-Charge 充电场站规划设计平台',
+    subTitle: 'EV Charging Station Lifecycle Design & Financial Modeling',
+    subTitleZh: '新能源充电场站选址、2D 布局、电气一次图与 ROI 建模平台',
+    description: 'EV charging station lifecycle management platform for site selection, interactive 2D layout design, financial ROI modeling, parametric single-line diagrams, and commissioning QC.',
+    descriptionZh: '新能源汽车充电场站全生命周期规划设计平台，集成场址评估选址、交互式 2D 平面布局、财务 ROI 收益建模、参数化电气单线图及投运质检 (QC) 闭环。',
+    fullOverview: 'Z-Charge EV Charging Site Design Studio streamlines end-to-end EV charging hub engineering from early-stage site feasibility and interactive 2D stall/transformer layout to 10-year financial ROI modeling, automated parametric single-line diagrams (SLD), and field commissioning quality control.',
+    fullOverviewZh: 'Z-Charge 充电场站规划设计平台打通新能源充电站全生命周期工程链路，覆盖前期选址评估、交互式 2D 车位与变配电布局、财务投资回报 (ROI) 测算、参数化电气一次单线图自动生成以及现场投运质检 (QC)。',
+    category: 'energy',
+    categoryLabel: 'CleanTech & Energy',
+    categoryLabelZh: '储能与清洁能源',
+    url: 'https://site.gz2ai.com/',
+    themeColor: 'emerald',
+    accentHex: '#10b981',
+    glowColor: 'rgba(16, 185, 129, 0.35)',
+    iconName: 'mapPin',
+    iconEmoji: '📐',
+    tags: ['Site Selection', '2D Layout CAD', 'Financial ROI', 'Single-Line Diagram'],
+    tagsZh: ['场站选址', '2D 布局设计', '财务 ROI 建模', '参数化电气一次图'],
+    metrics: [
+      { label: '2D Layout', labelZh: '交互式 2D 布局', value: '2D CAD', change: 'Live', isPositive: true },
+      { label: 'ROI & SLD', labelZh: '财务建模与一次图', value: '5-Stage', change: 'QC', isPositive: true },
+      { label: 'Financial Model', labelZh: '投资回报测算', value: 'NPV/IRR', change: '10-Yr', isPositive: true },
+      { label: 'Electrical SLD', labelZh: '电气单线图', value: 'Auto', change: 'Parametric', isPositive: true },
+    ],
+    highlights: [
+      {
+        title: 'Site Selection & Interactive 2D Layout Design',
+        titleZh: '场址评估与交互式 2D 场站布局',
+        desc: 'Evaluate grid capacity, traffic flow, and ADA clearance while placing chargers, switchgear, and transformers on an interactive 2D layout canvas.',
+        descZh: '综合评估电网容量、车流可达性与规范间距，在交互式 2D 画布上直观完成充电桩、配电柜与变压器布设。'
+      },
+      {
+        title: 'Financial ROI & Parametric Single-Line Diagrams',
+        titleZh: '财务 ROI 收益建模与参数化电气单线图',
+        desc: 'Model CapEx, OpEx, utility tariffs, and payback curves alongside auto-generated parametric electrical single-line diagrams.',
+        descZh: '同步测算建设成本、运营电费与投资回收期，并根据场站功率配置自动生成参数化电气一次单线图。'
+      },
+      {
+        title: 'Structured Field Commissioning QC',
+        titleZh: '全流程现场投运质检 (QC) 闭环',
+        desc: 'Standardized pre-commissioning checklists, electrical safety sign-offs, and handover readiness tracking for station launch.',
+        descZh: '提供标准化投运前检查清单、电气安全验收核验与交付就绪度追踪，保障场站高质量按期上线。'
+      }
+    ],
+    techStack: ['React', 'TypeScript', '2D Canvas', 'ROI Engine'],
+    demoType: 'site'
   }
 ];
 
@@ -421,7 +471,7 @@ export const FOUNDER_INFO = {
     'TypeScript / React 19'
   ],
   systemStats: {
-    totalActivePipelines: '8 Active Platforms',
+    totalActivePipelines: '9 Active Platforms',
     globalTelemetryUptime: '99.98%',
     totalModelsDeployed: '14 Production Models',
     apiAvgLatency: '35ms'
