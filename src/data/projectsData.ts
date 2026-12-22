@@ -214,7 +214,7 @@ export const PROJECTS_DATA: ProjectItem[] = [
     category: 'enterprise',
     categoryLabel: 'Enterprise Systems',
     categoryLabelZh: '企业核心系统',
-    url: 'https://cpms.gz2ai.com/',
+    url: 'https://z-charge-cpms-pro.ai.studio/',
     themeColor: 'pink',
     accentHex: '#f472b6',
     glowColor: 'rgba(244, 114, 182, 0.35)',

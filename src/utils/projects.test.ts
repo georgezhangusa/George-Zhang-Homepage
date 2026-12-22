@@ -206,7 +206,10 @@ test('filterProjects includes Z-Charge EV Charging Site Design Studio in energy 
   const energyProjects = filterProjects(PROJECTS_DATA, 'energy', '');
   assert.ok(energyProjects.some(p => p.id === 'site' && p.url === 'https://site.gz2ai.com/'));
 
-  const siteSearch = filterProjects(PROJECTS_DATA, 'all', 'Z-Charge');
+  const siteSearch = filterProjects(PROJECTS_DATA, 'all', 'Site Design Studio');
   assert.equal(siteSearch.length, 1);
   assert.equal(siteSearch[0].id, 'site');
+
+  const cpmsProject = PROJECTS_DATA.find(p => p.id === 'cpms');
+  assert.equal(cpmsProject?.url, 'https://z-charge-cpms-pro.ai.studio/');
 });
